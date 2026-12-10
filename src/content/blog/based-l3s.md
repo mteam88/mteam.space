@@ -1,7 +1,7 @@
 ---
 title: "How Base can solve their short term blob problems with based L3s using altDA"
 description:
-    based l3s on centralized sequencer L2s and how they are cool
+    Based L3s that share Base's sequencer and post data to altDA can take load off Ethereum blobs, with full synchronous composability and no new fragmentation.
 draft: false
 featured: false
 tags:

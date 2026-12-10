@@ -79,7 +79,7 @@ claude -p "You need to setup this new worktree. Copy any and all files you may n
 
 4.  Merge back to main (or another branch to PR if I'm working with other people) with `sir settle`or the Codex App's apply tool. I almost never use manual git commands anymore.
 
-![](/assets/agentic-workflow/settle.gif)
+<video src="/assets/agentic-workflow/settle.mp4" width="1850" height="1080" autoplay loop muted playsinline aria-label="sir settle merging a worktree back to main" style="width:100%;height:auto"></video>
 
 The highest leverage workflow for you will probably be different for me, so here are some of the things I thought about when crafting this workflow:
 
