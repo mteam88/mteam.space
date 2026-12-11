@@ -10,6 +10,7 @@ const here = new URL('.', import.meta.url).pathname;
 const SITE = (process.argv[2] ? process.argv[2].replace(/\/?$/, '/') : here + 'dist/site/'), PUBLIC = here + 'public/';
 const ORIGIN = 'https://mteam.space';
 const NAME = 'Matthew Edelen';
+const GA = 'G-8JZDDB21MM';
 const HOME_DESC = 'Matthew Edelen: cofounder of Spire Labs, experimenting with agents, hanging out at Ohio State. Writing on MEV, markets and agents.';
 if (!existsSync(SITE + 'index.html')) { console.error('run node build.mjs first'); process.exit(1); }
 const POSTS = loadPosts();
@@ -38,6 +39,10 @@ for (const file of htmlFiles(SITE)) {
   const title = unesc((html.match(/<title>([^<]*)<\/title>/) || [, NAME])[1]);
   const desc = unesc((html.match(/<meta name="description" content="([^"]*)">/) || [, ''])[1]) || HOME_DESC;
   const tags = [
+    // visits: the same GA4 property the Astro site used (history-change page views are on by default
+    // in GA4, so in-page route changes count too). Only on the real domain, never dev or previews.
+    `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA}"></script>`,
+    `<script>if(location.hostname==='mteam.space'){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA}')}</script>`,
     `<link rel="icon" href="/favicon.svg" type="image/svg+xml">`,
     `<link rel="alternate" type="application/rss+xml" title="${NAME}" href="/rss.xml">`,
     path && `<link rel="canonical" href="${ORIGIN}${path}">`,
