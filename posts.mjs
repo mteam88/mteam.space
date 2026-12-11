@@ -1,8 +1,8 @@
 // Build-time: the blog's markdown -> the posts the dots site embeds (newest first).
-// Needs `marked`: run `npm install` in concepts/dots once.
+// Needs `marked`: run `npm install` once.
 import { readFileSync, readdirSync } from 'node:fs';
 import { marked } from 'marked';
-const BLOG = new URL('../../src/content/blog/', import.meta.url).pathname;
+const BLOG = new URL('./posts/', import.meta.url).pathname;
 // assets live on the real site until this ships inside it
 const SITE = 'https://mteam.space';
 

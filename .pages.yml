@@ -6,7 +6,7 @@ content:
   - name: content
     label: Articles
     type: collection
-    path: src/content/blog
+    path: posts
     fields: 
       - name: title
         type: text

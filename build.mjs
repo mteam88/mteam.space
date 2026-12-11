@@ -32,7 +32,7 @@ const { buildPics } = await import(here + 'pics.mjs');
 mkdirSync(here + 'dist/site', { recursive: true });
 const PICS = await buildPics(here, here + 'dist/site/');
 for (const p of PICS.problems) console.log('picture skipped: ' + p);
-const PICLIST = PICS.manifest.map(({ key, file, v, cols, rows, need, N, bw, bh, ox, pw, alt, intro, loop, assets, half, live }) => ({ key, file, v, cols, rows, need, N, bw, bh, ox, pw, ...(alt.length ? { alt } : {}), intro, loop, assets, ...(half ? { half: 1 } : {}), ...(live ? { live } : {}) }));
+const PICLIST = PICS.manifest.map(({ key, file, v, cols, rows, need, N, bw, bh, ox, pw, alt, intro, loop, assets, half, live, months }) => ({ key, file, v, cols, rows, need, N, bw, bh, ox, pw, ...(alt.length ? { alt } : {}), intro, loop, assets, ...(half ? { half: 1 } : {}), ...(live ? { live } : {}), ...(months ? { months } : {}) }));
 const SR = C.about.trim().split(/\n\s*\n/).map(p => '<p>' + esc(p.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ')) + '</p>').join('');
 
 /* ---------- the page ---------- */

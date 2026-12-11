@@ -1,5 +1,5 @@
-# Builds the dots site (concepts/dots) and ships it to the mteam-space Worker, which serves mteam.space
-# (static assets + /live.json, see concepts/dots/wrangler.jsonc). Repo secrets: CLOUDFLARE_API_TOKEN (scoped to
+# Builds the site and ships it to the mteam-space Worker, which serves mteam.space
+# (static assets + /live.json, see wrangler.jsonc). Repo secrets: CLOUDFLARE_API_TOKEN (scoped to
 # Workers + the mteam.space zone) and CLOUDFLARE_ACCOUNT_ID.
 name: Deploy mteam.space
 
@@ -13,9 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-    defaults:
-      run:
-        working-directory: concepts/dots
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,5 +24,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          workingDirectory: concepts/dots
           command: deploy

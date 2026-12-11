@@ -281,7 +281,7 @@ def({ g: 'Your life, and just for fun', title: 'O-H  I-O', data: 'Shows on Ohio 
     return f;
   } });
 
-def({ g: 'Your life, and just for fun', title: 'Raising the tree', data: 'Dec 1–25. On Christmas Day the tree stays up all day.',
+def({ g: 'Your life, and just for fun', title: 'Raising the tree', months: [12], data: 'December only (the site plays it Dec 1–31).',
   why: 'Not a clip-art tree: the crew builds it, tier by tier, then someone climbs the ladder with the star. Then the lights come on, then the words.',
   cols: 100, rows: 62, intro: 9000, loop: 4000, frame(t) {
     const f = [], cx = 50, top = 8, gy = 50;

@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync, cpSync, existsSync, readdirSync, statSync 
 import { loadPosts } from './posts.mjs';
 
 const here = new URL('.', import.meta.url).pathname;
-const SITE = (process.argv[2] ? process.argv[2].replace(/\/?$/, '/') : here + 'dist/site/'), PUBLIC = here + '../../public/';
+const SITE = (process.argv[2] ? process.argv[2].replace(/\/?$/, '/') : here + 'dist/site/'), PUBLIC = here + 'public/';
 const ORIGIN = 'https://mteam.space';
 const NAME = 'Matthew Edelen';
 const HOME_DESC = 'Matthew Edelen: cofounder of Spire Labs, experimenting with agents, hanging out at Ohio State. Writing on MEV, markets and agents.';

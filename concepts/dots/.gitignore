@@ -1,9 +1,0 @@
-node_modules/
-dist/
-.wrangler/
-# QA videos, screenshots, research notes, rollback notes: local only
-qa/
-# the original commercial font (FT Regola Neue); the site uses Figtree (OFL)
-regola-*.woff2
-# agent design briefs
-pictures/BRIEF*.md

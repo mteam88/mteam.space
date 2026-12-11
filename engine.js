@@ -1462,6 +1462,8 @@ function create(root, user) {
     getLive(); setInterval(getLive, 15 * 60e3);
   }
   const liveOk = e => !e.live || e.live.every(k => window.DOTS_LIVE && window.DOTS_LIVE[k] != null);
+  // seasonal pictures (e.months, 1-12) only play in their months, by the visitor's clock
+  const inSeason = e => !e.months || e.months.includes(new Date().getMonth() + 1);
   // keys in the order they should come next: unseen first (any order), then seen longest ago (with a little give).
   // Never one on screen or booked, nor one of the last dozen seen
   function picOrder() {
@@ -1469,7 +1471,7 @@ function create(root, user) {
     const skip = new Set(seen.slice(-Math.min(12, Math.floor(picVariants.size / 3))));
     for (const j of jobs.values()) if (j.pic) skip.add(j.pic.e.key);
     if (BOOK) skip.add(BOOK.e.key);
-    return [...picVariants.keys()].filter(k => !skip.has(k) && picVariants.get(k).every(liveOk)).map(k => [at.has(k) ? at.get(k) + rand(0, 8) : rand(-1000, -900), k]).sort((a, b) => a[0] - b[0]).map(a => a[1]);
+    return [...picVariants.keys()].filter(k => !skip.has(k) && picVariants.get(k).every(e => liveOk(e) && inSeason(e))).map(k => [at.has(k) ? at.get(k) + rand(0, 8) : rand(-1000, -900), k]).sort((a, b) => a[0] - b[0]).map(a => a[1]);
   }
   // every dot a picture could draw on: free now, plus the ones pictures hold (they come back)
   function picSupply() { let n = picFree(); for (const j of jobs.values()) if (j.pic) n += j.slots.length; return n; }

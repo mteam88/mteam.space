@@ -124,7 +124,7 @@ async function probe(id, core, engine, src, PIC, mine) {
           alt.push([w, r.rowsN]);
         }
       }
-      return { key: k, cols: d.cols, rows: d.rows, need, N, bw, bh: rowsN, ox, pw, alt, intro: d.intro || 0, loop: Math.round(d.loop), assets, bytes, ...(d.live ? { live: d.live } : {}) };
+      return { key: k, cols: d.cols, rows: d.rows, need, N, bw, bh: rowsN, ox, pw, alt, intro: d.intro || 0, loop: Math.round(d.loop), assets, bytes, ...(d.live ? { live: d.live } : {}), ...(d.months ? { months: d.months } : {}) };
     };
     try {
       const m = measure(d); pics.push(m);

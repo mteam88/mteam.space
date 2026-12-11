@@ -1,27 +1,12 @@
-# build output
-dist/
-.output/
-
-# dependencies
 node_modules/
+dist/
+.wrangler/
+# QA videos, screenshots, research notes, rollback notes: local only
+qa/
+# the original commercial font (FT Regola Neue); the site uses Figtree (OFL)
+regola-*.woff2
+# agent design briefs
+pictures/BRIEF*.md
 
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-
-# environment variables
 .env
-.env.production
-
-# macOS-specific files
 .DS_Store
-
-# ignore .astro directory
-.astro
-
-# ignore Jampack cache files
-.jampack/
-node_modules

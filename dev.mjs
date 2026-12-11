@@ -8,7 +8,7 @@ import { join, extname, normalize } from 'node:path';
 
 const here = new URL('.', import.meta.url).pathname;
 const SITE = join(here, 'dist/site');
-const BLOG = join(here, '../../src/content/blog');
+const BLOG = join(here, 'posts');
 const PORT = +process.env.PORT || 4777;
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.mp4': 'video/mp4', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json', '.bin': 'application/octet-stream' };
 
@@ -92,8 +92,8 @@ createServer(async (req, res) => {
     try { await stat(join(SITE, p, 'index.html')); res.writeHead(301, { location: p.replace(/\/?$/, '/') + url.search }); return res.end(); }
     catch { file = join(SITE, '404.html'); status = 404; }
   }
-  // site assets (/assets/...) come from the Astro site's public/ folder, like they will in production
-  if (status === 404 && p.startsWith('/assets/')) { try { const pub = join(here, '../../public', p); await stat(pub); file = pub; status = 200; } catch {} }
+  // post images (/assets/...) come from public/, which cutover.mjs copies into the built site
+  if (status === 404 && p.startsWith('/assets/')) { try { const pub = join(here, 'public', p); if ((await stat(pub)).isFile()) { file = pub; status = 200; } } catch {} }
   let body = await readFile(file);
   const type = TYPES[extname(file)] || 'application/octet-stream';
   if (type.startsWith('text/html')) body = body.toString().replace('<head>', '<head>' + CLIENT);
