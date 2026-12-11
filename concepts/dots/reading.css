@@ -1,0 +1,124 @@
+/* reading pages (an article, the Writing index): option C, "Rail". Everything sits in #post, over the
+   dots stage. The header (name, Writing, date, title, dek) is drawn by the dots, so its HTML is invisible;
+   the rest is real HTML that fades in as the dots let go of it. */
+#post { --ink: #ebe6dc; --muted: #7f7b73; --soft: #c9c3b8; --o: #ff5a1f; --b: #4c8dff; --g: #38d98a; --measure: 664px;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Noto Sans Mono", Menlo, monospace;
+  position: absolute; left: 0; top: 0; width: 100%; z-index: 2; pointer-events: none; color: var(--ink);
+  font: 400 18px/1.7 Figtree, system-ui, sans-serif; font-kerning: normal; -webkit-font-smoothing: antialiased; }
+#post[hidden] { display: none; }
+#post ::selection { background: rgba(255, 90, 31, .32); color: #fff; }
+#post canvas { display: block; }
+#post .fade { opacity: 0; transition: opacity .45s ease; }
+#post .fade.on { opacity: 1; pointer-events: auto; }
+
+/* header: the dots draw these */
+#post .top { padding: var(--top) var(--pad) 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+#post .top .name { font: 500 var(--ns)/1.02 Figtree, system-ui, sans-serif; color: transparent; text-decoration: none; max-width: 8.4em; }
+#post .top nav { padding-top: 10px; font-size: 16px; line-height: 20px; }
+#post .top a, #post .head * { color: transparent; text-decoration: none; }
+
+#post .layout { display: grid; grid-template-columns: var(--pad) 301px minmax(0, 40px) minmax(0, var(--measure)) 1fr; }
+#post .col { grid-column: 4; min-width: 0; }
+#post .head { padding: 96px 0 0; }
+#post .meta { font-size: 15px; line-height: 20px; display: flex; gap: 12px; margin-bottom: 22px; }
+#post .meta span + span::before { content: '·'; margin-right: 12px; }
+#post h1 { margin: 0; font-weight: 500; font-size: 52px; line-height: 1.06; letter-spacing: -0.026em; text-wrap: balance; }
+#post .dek { margin: 22px 0 0; font-size: 20px; line-height: 1.5; }
+
+/* the rail: a dot map of the whole post */
+#post .railcol { grid-column: 2; position: relative; }
+#post .rail { position: sticky; top: 40px; margin-top: 96px; height: calc(100vh - 120px); max-height: 1000px; }
+#post .rail canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; }
+#post .rail .labels { position: absolute; inset: 0; pointer-events: none; }
+#post .rail .labels a { position: absolute; left: 98px; right: 0; font-size: 13px; line-height: 15px; color: var(--muted);
+  text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .2s; }
+#post .railcol.on .labels a { pointer-events: auto; }
+#post .rail .labels a .n { display: inline-block; min-width: 28px; font-variant-numeric: tabular-nums; }
+#post .rail .labels a.on { color: var(--ink); }
+#post .rail .labels a:hover { color: #fff; }
+#post .rail .pct { position: absolute; left: 0; bottom: -28px; font-size: 12px; line-height: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+#post .bar { display: none; }
+
+/* reading */
+#post .prose { margin-top: 72px; max-width: var(--measure); hanging-punctuation: first; }
+#post .prose > * { margin: 0 0 1.2em; }
+#post .prose p { text-wrap: pretty; }
+#post .prose strong { font-weight: 500; color: #fff8ec; }
+#post .prose h2 { font-weight: 500; font-size: 30px; line-height: 1.15; letter-spacing: -0.015em; margin: 2.5em 0 .75em; text-wrap: balance; scroll-margin-top: 40px; }
+#post .prose h2 .num { display: block; font-size: 15px; letter-spacing: .04em; margin: 0 0 10px; color: var(--muted); font-weight: 400; }
+#post .prose h2 .num:empty { display: none; }
+#post .prose h2 .num::after { content: '.'; }
+#post .prose h2:first-child { margin-top: 0; }
+#post .prose a { text-decoration: none; color: var(--ink);
+  background-image: radial-gradient(circle at 50% 50%, var(--muted) 0 1px, transparent 1.35px);
+  background-size: 5px 4px; background-repeat: repeat-x; background-position: 0 calc(100% - 1px); padding-bottom: 3px; transition: color .15s; }
+#post .prose a:hover { color: #fff; background-image: radial-gradient(circle at 50% 50%, var(--o) 0 1.2px, transparent 1.6px); }
+#post .prose blockquote { margin: 2.1em 0; padding: .1em 0 .1em 30px; color: var(--soft); font-size: 19px; line-height: 1.62;
+  background-image: radial-gradient(circle at 50% 50%, var(--b) 0 1.45px, transparent 1.9px);
+  background-size: 5px 5px; background-repeat: repeat-y; background-position: 0 4px; }
+#post .prose blockquote > * { margin: 0 0 .8em; }
+#post .prose blockquote > :last-child { margin-bottom: 0; }
+#post .prose .cite { color: var(--muted); font-size: 15px; }
+#post .prose .cite a { color: var(--muted); }
+#post .prose .qlist { padding: 0; list-style: none; }
+#post .prose .qlist li { margin: 0 0 .7em; }
+#post .prose ul, #post .prose ol { padding-left: 1.5em; }
+#post .prose ul:not(.qlist) { list-style: none; }
+#post .prose ul:not(.qlist) > li { position: relative; }
+#post .prose ul:not(.qlist) > li::before { content: ''; position: absolute; left: -1.05em; top: .78em; width: 2.9px; height: 2.9px; border-radius: 50%; background: var(--muted); }
+#post .prose li { margin: 0 0 .55em; padding-left: .15em; }
+#post .prose ol > li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+#post .prose code { font-family: var(--mono); font-size: .8em; color: #f1e6d2; background: #1a1b1f; border: 1px solid #25262b; border-radius: 4px; padding: .1em .36em; white-space: nowrap; }
+#post .prose pre { position: relative; margin: 1.8em 0; padding: 18px 20px; overflow-x: auto; background: #15161a; border: 1px solid #212226; border-radius: 6px;
+  font: 14px/1.65 var(--mono); color: #e6decf; white-space: pre-wrap; word-break: break-word; }
+#post .prose pre code { all: unset; font: inherit; white-space: inherit; }
+#post .prose figure { margin: 2em 0; }
+#post .prose img, #post .prose video { display: block; max-width: 100%; height: auto; border-radius: 5px; border: 1px solid #222327; background: #141518; }
+#post .prose hr { border: 0; height: 5px; margin: 2.4em 0; background: radial-gradient(circle, var(--muted) 0 1.2px, transparent 1.6px) 0 0 / 10px 5px repeat-x; }
+#post .tomb { display: inline-block; width: 15px; height: 15px; margin-left: 10px; vertical-align: -1px;
+  background: radial-gradient(circle at 2.5px 2.5px, var(--o) 0 1.45px, transparent 1.9px) 0 0 / 5px 5px; }
+#post .after { margin: 96px 0 0; padding: 0 0 120px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; font-size: 16px; }
+#post .after a { text-decoration: none; color: var(--ink); }
+#post .after small { display: block; color: var(--muted); font-size: 14px; margin-bottom: 6px; }
+#post .after .nx { text-align: right; }
+#post .after a:hover span { text-decoration: underline; text-decoration-color: var(--o); text-underline-offset: 4px; }
+
+/* the Writing index */
+#post .ix .col { grid-column: 2 / 5; max-width: 1200px; }
+#post .scale { position: relative; height: 30px; margin: 60px 0 6px; }
+#post .row { display: grid; grid-template-columns: 352px minmax(0, 1fr) auto; column-gap: 28px; align-items: start; padding: 17px 0 19px; text-decoration: none; color: var(--ink); border-top: 1px solid #1b1c1f; }
+#post .row .strip { margin-top: 2px; }
+#post .row .t { font-weight: 500; font-size: 20px; line-height: 1.3; }
+#post .row .d { display: block; color: var(--muted); font-weight: 400; font-size: 15.5px; line-height: 1.5; margin-top: 5px; }
+#post .row time { color: var(--muted); font-size: 14px; padding-top: 4px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#post .row:hover .t > span:first-child { text-decoration: underline; text-decoration-color: var(--o); text-underline-offset: 4px; }
+#post .ix .end { height: 120px; }
+
+@media (max-width: 1100px) {
+  #post .layout { grid-template-columns: var(--pad) minmax(0, 1fr) var(--pad); }
+  #post .railcol { display: none; }
+  #post .col, #post .ix .col { grid-column: 2; max-width: var(--measure); justify-self: center; width: 100%; }
+  #post .bar { display: block; position: sticky; top: 0; z-index: 5; background: rgba(14, 15, 16, .94); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); padding: 10px var(--pad) 8px; margin-top: 8px; }
+  #post .bar .lab { font-size: 13px; color: var(--muted); line-height: 16px; height: 16px; margin-bottom: 7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #post .bar .lab b { font-weight: 500; color: var(--ink); }
+  #post .bar canvas { width: 100%; height: 10px; }
+  /* the index stacks: the month strip runs above each title */
+  #post .row { grid-template-columns: minmax(0, 1fr) auto; row-gap: 10px; }
+  #post .row .strip { grid-column: 1 / -1; margin: 0; }
+}
+@media (max-width: 720px) {
+  #post { font-size: 17px; line-height: 1.68; }
+  #post .top nav { padding-top: 6px; }
+  #post .head { padding-top: 40px; }
+  #post h1 { font-size: 36px; line-height: 1.08; }
+  #post .dek { font-size: 18.5px; }
+  #post .prose { margin-top: 44px; }
+  #post .prose h2 { font-size: 25px; margin-top: 2.2em; }
+  #post .prose blockquote { font-size: 17.5px; padding-left: 22px; }
+  #post .prose pre { font-size: 13px; padding: 14px 15px; }
+  #post .prose ul, #post .prose ol { padding-left: 1.25em; }
+  #post .after { grid-template-columns: 1fr; padding-bottom: 72px; }
+  #post .after .nx { text-align: left; }
+  #post .row .t { font-size: 18.5px; }
+  #post .scale { margin-top: 40px; }
+}

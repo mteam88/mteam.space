@@ -1,0 +1,17 @@
+// mteam.space: static site (build.mjs + cutover.mjs -> dist/site) + worker.js for /live.json. Deploy: npm run deploy
+{
+  "name": "mteam-space",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "dist/site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/live.json"],
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // today's numbers from yosef-hub (hub/live.py on 127.0.0.1:8831) through the yosef-hub tunnel
+  "vpc_services": [{ "binding": "HUB", "service_id": "01a26351-0bcd-7320-9ae8-51174c760457" }],
+  // live since 2026-12-10 (was GitHub Pages; rollback notes in qa/rollback-dns.txt, local only)
+  "routes": [{ "pattern": "mteam.space", "custom_domain": true }]
+}

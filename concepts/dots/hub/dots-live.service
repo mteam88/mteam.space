@@ -1,0 +1,18 @@
+# ~/.config/systemd/user/dots-live.service on yosef-hub
+[Unit]
+Description=mteam.space live counters (127.0.0.1:8831/live.json, read-only over Yosef life.db/index.db)
+After=network-online.target
+
+[Service]
+Type=simple
+Slice=yosef-batch.slice
+Environment=PORT=8831
+ExecStart=/usr/bin/python3 /home/mte/Documents/Coding/dots-live/live.py
+Restart=always
+RestartSec=10
+Nice=10
+MemoryHigh=128M
+MemoryMax=256M
+
+[Install]
+WantedBy=default.target

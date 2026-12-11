@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dot Pictures</title>
+<style>
+:root{--bg:#0e0f10;--ink:#ebe6dc;--mute:#7f7b73;--line:#1d1e20}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,ui-sans-serif,system-ui,sans-serif}
+@font-face{font-family:Figtree;font-weight:400;src:url(/pictures/f400.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:500;src:url(/pictures/f500.woff2) format('woff2')}
+header{max-width:1120px;margin:0 auto;padding:56px 24px 8px}
+h1{font-weight:500;font-size:28px;margin:0 0 10px;letter-spacing:-.01em}
+header p{color:var(--mute);margin:0 0 6px;max-width:760px}
+.groups{max-width:1120px;margin:0 auto;padding:8px 24px 80px}
+h2{font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:44px 0 14px;border-top:1px solid var(--line);padding-top:18px}
+.grid{display:flex;flex-wrap:wrap;gap:30px 36px;align-items:flex-start}
+.tile{min-width:0;flex:0 0 auto}
+.era{margin:90px 0 0;padding-top:24px;border-top:2px solid #2a2b2d;color:#7f7b73;font-size:18px}
+.tile .small{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#7f7b73;border:1px solid #2a2b2d;border-radius:3px;padding:0 5px;margin-left:6px}
+.tile canvas{display:block;max-width:100%;height:auto;cursor:pointer;background:var(--bg);border-radius:4px}
+.tile .cap{display:flex;gap:10px;align-items:baseline;margin-top:8px}
+.tile .n{color:var(--mute);font-size:13px;min-width:22px}
+.tile h3{font-weight:500;font-size:16px;margin:0}
+.tile p{margin:2px 0 0 32px;color:#b9b4aa;font-size:14px}
+.tile .data{color:var(--mute);font-size:13px;margin-top:4px}
+#filter{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;z-index:5;background:var(--bg);max-width:1120px;margin:0 auto;padding:12px 24px;border-bottom:1px solid var(--line)}
+#filter button,.fb button{font:inherit;font-size:13px;color:#b9b4aa;background:#17181a;border:1px solid #2a2b2d;border-radius:999px;padding:3px 11px;cursor:pointer}
+#filter button.on{color:var(--ink);border-color:#7f7b73}
+#filter i{font-style:normal;color:var(--mute);margin-left:2px}
+.fb{display:flex;gap:6px;align-items:center;margin:8px 0 0 32px}
+.fb button{padding:2px 9px;filter:grayscale(1);opacity:.75}
+.fb button:hover{opacity:1}
+.tile[data-vote="1"] .fb .up{filter:none;opacity:1;border-color:#38d98a;background:#16261e}
+.tile[data-vote="-1"] .fb .down{filter:none;opacity:1;border-color:#ff5a1f;background:#2a1912}
+.tile[data-vote="-1"] canvas{opacity:.35}
+.fb .note-btn{filter:none;font-size:12px}
+.fb .saved{font-size:12px;color:var(--mute)}
+.tile textarea.note{display:block;width:calc(100% - 32px);margin:6px 0 0 32px;min-height:52px;background:#141517;color:var(--ink);border:1px solid #2a2b2d;border-radius:6px;padding:6px 8px;font:inherit;font-size:13px;resize:vertical}
+.tile textarea.note[hidden]{display:none}
+body[data-filter="up"] .tile:not([data-vote="1"]),body[data-filter="todo"] .tile:not([data-vote="0"]),body[data-filter="down"] .tile:not([data-vote="-1"]){display:none}
+@media (max-width:560px){header{padding-top:32px}}
+</style></head><body>
+<header>
+  <h1>What the dots could draw</h1>
+  <p>Each picture plays live, at the size the site uses, using only the dots in its pile at the bottom. Dots only move: they never appear or disappear. Click a picture to replay it.</p>
+  <p>Round 3: no jokes, no tweets. Just things that look cool in dots: chaos, algorithms, machines, space, and Bad Apple. Earlier rounds are at the bottom.</p>
+  <p>Vote 👍 / 👎 and leave a quick note under any picture. It saves as you go and I read it straight from the server.</p>
+</header>
+<div id="filter"><button data-f="all" class="on">All</button><button data-f="up">👍 <i>0</i></button><button data-f="todo">Not voted <i>0</i></button><button data-f="down">👎 <i>0</i></button></div>
+<div class="groups" id="groups"></div>
+<script src="/pictures/engine.js"></script>
+<script src="/pictures/core.js"></script>
+<script src="/pictures/set-tiny.js"></script>
+<script src="/pictures/set-ai.js"></script>
+<script src="/pictures/set-solids.js"></script>
+<script src="/pictures/set-scenes.js"></script>
+<script src="/pictures/set-encore.js"></script>
+<script src="/pictures/set-screen.js"></script>
+<script src="/pictures/set-chaos.js"></script>
+<script src="/pictures/set-algo.js"></script>
+<script src="/pictures/set-machines.js"></script>
+<script src="/pictures/set-cosmos.js"></script>
+<script src="/pictures/set-shimmer.js"></script>
+<script src="/pictures/set-fluid.js"></script>
+<script src="/pictures/set-waves.js"></script>
+<script src="/pictures/set-compute.js"></script>
+<script src="/pictures/set-nature.js"></script>
+<script src="/pictures/set-art.js"></script>
+<script src="/pictures/set-0.js"></script>
+<script src="/pictures/set-small.js"></script>
+<script src="/pictures/set-motion.js"></script>
+<script src="/pictures/set-counters.js"></script>
+<script src="/pictures/set-life.js"></script>
+<script src="/pictures/mount.js"></script>
+</body></html>

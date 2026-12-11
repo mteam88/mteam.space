@@ -1,0 +1,586 @@
+{
+ "screen:Bad Apple!!, all of it": {
+  "vote": 1,
+  "at": "2026-12-10T05:24:51.278Z"
+ },
+ "screen:Oil and water": {
+  "vote": -1,
+  "at": "2026-12-10T05:24:53.141Z"
+ },
+ "screen:Two slits": {
+  "vote": -1,
+  "at": "2026-12-10T05:24:53.868Z"
+ },
+ "screen:Coral from a pile": {
+  "vote": 1,
+  "at": "2026-12-10T05:24:56.051Z"
+ },
+ "chaos:A hair apart": {
+  "vote": 1,
+  "at": "2026-12-10T05:24:58.518Z"
+ },
+ "chaos:Butterfly": {
+  "vote": -1,
+  "at": "2026-12-10T05:24:59.576Z"
+ },
+ "chaos:Lockstep": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:01.497Z"
+ },
+ "chaos:Figure eight": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:02.377Z"
+ },
+ "chaos:Three, four, five": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:04.260Z"
+ },
+ "chaos:Strange attractor": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:07.067Z"
+ },
+ "chaos:Three magnets": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:07.834Z"
+ },
+ "algo:Four ways to sort": {
+  "vote": 1,
+  "at": "2026-12-10T06:32:25.493Z",
+  "note": "take off the words"
+ },
+ "algo:Carve, then flood": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:20.736Z"
+ },
+ "algo:The glider gun": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:22.266Z"
+ },
+ "algo:Langton's ant": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:26.822Z"
+ },
+ "algo:The chaos game": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:28.599Z"
+ },
+ "algo:Circles on circles": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:36.356Z",
+  "note": "have variations where it draws other things too"
+ },
+ "algo:Times tables": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:38.761Z"
+ },
+ "algo:Fold it eight times": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:39.772Z"
+ },
+ "algo:Tower of Hanoi": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:40.677Z"
+ },
+ "machines:The whole machine": {
+  "note": "we can do better here bruh",
+  "at": "2026-12-10T06:32:49.561Z",
+  "vote": 1
+ },
+ "machines:Galton board": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:49.385Z"
+ },
+ "machines:Hourglass": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:55.775Z",
+  "note": "make this smaller"
+ },
+ "machines:Brachistochrone": {
+  "vote": -1,
+  "at": "2026-12-10T05:25:57.218Z"
+ },
+ "machines:Pendulum wave": {
+  "vote": 1,
+  "at": "2026-12-10T05:25:59.072Z"
+ },
+ "machines:Strandbeest": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:00.375Z"
+ },
+ "machines:Chladni plate": {
+  "vote": -1,
+  "at": "2026-12-10T05:26:03.025Z"
+ },
+ "cosmos:Earthrise": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:05.585Z"
+ },
+ "cosmos:Arecibo message": {
+  "vote": -1,
+  "at": "2026-12-10T05:26:07.301Z"
+ },
+ "cosmos:donut.c": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:12.831Z",
+  "note": "this my fave!!"
+ },
+ "cosmos:Straight lines only": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:15.152Z"
+ },
+ "cosmos:Tesseract": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:15.821Z"
+ },
+ "cosmos:Unknown pleasures": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:17.274Z"
+ },
+ "cosmos:Equal areas, equal times": {
+  "vote": -1,
+  "at": "2026-12-10T05:26:19.675Z"
+ },
+ "cosmos:Pale blue dot": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:21.874Z"
+ },
+ "cosmos:The corner": {
+  "vote": -1,
+  "at": "2026-12-10T05:26:32.213Z"
+ },
+ "fluid:Pi from two blocks": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:34.306Z"
+ },
+ "fluid:Ball in a spinning hexagon": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:35.953Z"
+ },
+ "fluid:One out, two in": {
+  "vote": 1,
+  "at": "2026-12-10T05:26:38.557Z"
+ },
+ "fluid:Dam break": {
+  "note": "we can do better, mb with color for pressure like the seb lague vid",
+  "at": "2026-12-10T05:27:11.529Z"
+ },
+ "fluid:Maxwell's demon": {
+  "vote": -1,
+  "at": "2026-12-10T05:27:13.900Z"
+ },
+ "fluid:Brownian motion": {
+  "vote": -1,
+  "at": "2026-12-10T05:27:17.484Z"
+ },
+ "fluid:The break": {
+  "vote": -1,
+  "at": "2026-12-10T05:27:27.278Z"
+ },
+ "waves:Where sine comes from": {
+  "vote": 1,
+  "at": "2026-12-10T05:27:31.466Z"
+ },
+ "waves:Square wave from sines": {
+  "vote": 1,
+  "at": "2026-12-10T05:27:32.497Z"
+ },
+ "waves:Harmonics": {
+  "vote": -1,
+  "at": "2026-12-10T05:27:37.910Z"
+ },
+ "waves:The sound barrier": {
+  "vote": -1,
+  "at": "2026-12-10T05:27:39.307Z"
+ },
+ "waves:Lissajous": {
+  "vote": 1,
+  "at": "2026-12-10T05:27:47.196Z"
+ },
+ "waves:Phase space": {
+  "vote": 1,
+  "at": "2026-12-10T05:27:56.858Z"
+ },
+ "waves:Coupled pendulums": {
+  "vote": -1,
+  "at": "2026-12-10T05:27:59.133Z"
+ },
+ "waves:Metronomes": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:01.557Z"
+ },
+ "waves:Prism": {
+  "vote": 1,
+  "at": "2026-12-10T05:28:02.982Z"
+ },
+ "compute:Lloyd's relaxation": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:07.535Z"
+ },
+ "compute:Gift wrapping": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:08.436Z"
+ },
+ "compute:Downhill": {
+  "note": "turn this into gradient descent more generally and do some more versions of it",
+  "at": "2026-12-10T06:33:00.051Z",
+  "vote": 1
+ },
+ "compute:Untangling the salesman": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:22.934Z"
+ },
+ "compute:Two spirals": {
+  "vote": 1,
+  "at": "2026-12-10T05:28:25.119Z"
+ },
+ "compute:The marble adder": {
+  "vote": 1,
+  "at": "2026-12-10T05:28:35.491Z"
+ },
+ "compute:Buffon's needle": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:43.089Z"
+ },
+ "compute:Brownian motion": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:44.321Z"
+ },
+ "nature:Slime mold": {
+  "vote": 1,
+  "at": "2026-12-10T05:28:51.530Z"
+ },
+ "nature:Sunflower": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:54.926Z"
+ },
+ "nature:Heartbeat": {
+  "vote": -1,
+  "at": "2026-12-10T05:28:58.986Z"
+ },
+ "nature:Fireflies": {
+  "vote": -1,
+  "at": "2026-12-10T05:29:01.278Z"
+ },
+ "nature:Ant highway": {
+  "vote": 1,
+  "at": "2026-12-10T05:29:04.104Z"
+ },
+ "nature:One rule, eight times": {
+  "note": "",
+  "at": "2026-12-10T05:29:20.545Z",
+  "vote": 1
+ },
+ "nature:Mitosis": {
+  "vote": -1,
+  "at": "2026-12-10T05:29:28.001Z"
+ },
+ "art:The Starry Night": {
+  "vote": 1,
+  "at": "2026-12-10T05:29:30.946Z"
+ },
+ "art:The Creation of Adam": {
+  "note": "this doesn't look good",
+  "at": "2026-12-10T05:29:42.963Z"
+ },
+ "art:Vitruvian Man": {
+  "vote": -1,
+  "at": "2026-12-10T05:29:45.538Z"
+ },
+ "art:The Great Wave": {
+  "vote": -1,
+  "at": "2026-12-10T05:29:55.826Z"
+ },
+ "art:First flight": {
+  "vote": 1,
+  "at": "2026-12-10T05:30:00.263Z"
+ },
+ "first:Followers, by crane": {
+  "vote": 1,
+  "at": "2026-12-10T05:30:10.815Z"
+ },
+ "first:The agent shop": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:12.105Z"
+ },
+ "first:Words typed today": {
+  "vote": 1,
+  "at": "2026-12-10T05:30:15.719Z"
+ },
+ "first:Prompts, in crates": {
+  "vote": 1,
+  "at": "2026-12-10T05:30:23.805Z"
+ },
+ "first:Day shift, night shift": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:25.809Z"
+ },
+ "first:Fast frames: the horse": {
+  "vote": 1,
+  "at": "2026-12-10T05:30:26.589Z"
+ },
+ "first:O-H  I-O": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:28.657Z"
+ },
+ "first:Raising the tree": {
+  "vote": 1,
+  "at": "2026-12-10T05:30:30.530Z"
+ },
+ "first:The cathedral": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:32.786Z"
+ },
+ "small:Who knocked that off?": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:35.827Z"
+ },
+ "small:The night watchman": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:36.877Z"
+ },
+ "small:Home for Christmas": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:38.396Z"
+ },
+ "small:Mason's mark": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:39.649Z"
+ },
+ "small:Full stop": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:42.504Z"
+ },
+ "motion:Newton's cradle": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:44.961Z"
+ },
+ "motion:Fast frames: pigeons": {
+  "vote": -1,
+  "at": "2026-12-10T05:30:47.631Z"
+ },
+ "motion:Starlings over Columbus": {
+  "vote": 1,
+  "at": "2026-12-10T05:31:01.219Z"
+ },
+ "motion:Eleven thousand": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:03.462Z"
+ },
+ "motion:Today, in two seconds": {
+  "vote": 1,
+  "at": "2026-12-10T05:31:06.310Z"
+ },
+ "motion:Twelve clocks": {
+  "vote": 1,
+  "at": "2026-12-10T05:31:12.490Z"
+ },
+ "motion:Weather over Columbus": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:15.361Z"
+ },
+ "counters:The treadwheel": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:19.210Z"
+ },
+ "counters:The mailroom": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:21.143Z"
+ },
+ "counters:Continue, 223 times": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:23.843Z"
+ },
+ "counters:The scroll that never ends": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:24.655Z"
+ },
+ "counters:Unlocks": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:28.277Z"
+ },
+ "counters:Local time, Columbus": {
+  "vote": -1,
+  "at": "2026-12-10T05:31:29.017Z"
+ },
+ "counters:Now playing": {
+  "vote": 1,
+  "at": "2026-12-10T05:31:38.914Z",
+  "note": "def want more variations on this"
+ },
+ "solids:Utah teapot": {
+  "vote": 1,
+  "at": "2026-12-10T05:41:16.157Z"
+ },
+ "solids:Stanford bunny": {
+  "vote": 1,
+  "at": "2026-12-10T05:41:17.163Z"
+ },
+ "solids:Trefoil": {
+  "vote": 1,
+  "at": "2026-12-10T05:41:19.776Z"
+ },
+ "scenes:The Scream": {
+  "vote": 1,
+  "at": "2026-12-10T05:41:30.918Z"
+ },
+ "shimmer:A lone tree": {
+  "vote": -1,
+  "at": "2026-12-10T05:42:15.722Z"
+ },
+ "shimmer:Aurora": {
+  "vote": -1,
+  "at": "2026-12-10T05:42:22.479Z"
+ },
+ "shimmer:Waterfall": {
+  "vote": -1,
+  "at": "2026-12-10T05:42:32.860Z"
+ },
+ "shimmer:Moon path": {
+  "vote": -1,
+  "at": "2026-12-10T05:42:34.235Z"
+ },
+ "shimmer:Rain": {
+  "vote": -1,
+  "at": "2026-12-10T05:42:41.678Z"
+ },
+ "fluid:Bubble chamber": {
+  "vote": 1,
+  "at": "2026-12-10T05:42:57.567Z"
+ },
+ "art:M87*": {
+  "vote": 1,
+  "at": "2026-12-10T05:43:12.907Z"
+ },
+ "art:The Medicean stars": {
+  "vote": -1,
+  "at": "2026-12-10T05:43:21.816Z"
+ },
+ "art:Saturn V": {
+  "vote": -1,
+  "at": "2026-12-10T05:43:37.598Z"
+ },
+ "ai:The step size": {
+  "vote": -1,
+  "at": "2026-12-10T05:58:00.233Z"
+ },
+ "ai:The saddle": {
+  "vote": -1,
+  "at": "2026-12-10T05:58:02.031Z"
+ },
+ "ai:Where the rain goes": {
+  "vote": -1,
+  "at": "2026-12-10T05:58:04.773Z"
+ },
+ "ai:The optimizer race": {
+  "vote": -1,
+  "at": "2026-12-10T05:58:06.714Z"
+ },
+ "ai:Noise into a world": {
+  "vote": 1,
+  "at": "2026-12-10T05:58:09.664Z"
+ },
+ "ai:Eight hundred digits": {
+  "vote": -1,
+  "at": "2026-12-10T05:58:32.458Z"
+ },
+ "ai:A forward pass": {
+  "vote": 1,
+  "at": "2026-12-10T05:58:41.024Z"
+ },
+ "solids:One side": {
+  "vote": 1,
+  "at": "2026-12-10T05:58:52.172Z"
+ },
+ "solids:Scrambled, then solved": {
+  "vote": 1,
+  "at": "2026-12-10T05:58:57.607Z"
+ },
+ "solids:Impossible triangle": {
+  "vote": 1,
+  "at": "2026-12-10T05:59:01.155Z"
+ },
+ "solids:Saturn year": {
+  "vote": 1,
+  "at": "2026-12-10T05:59:19.623Z"
+ },
+ "solids:Menger sponge": {
+  "vote": 1,
+  "at": "2026-12-10T05:59:25.158Z"
+ },
+ "scenes:A trip to the Moon": {
+  "vote": -1,
+  "at": "2026-12-10T05:59:35.371Z"
+ },
+ "scenes:Mona Lisa": {
+  "vote": 1,
+  "at": "2026-12-10T05:59:42.026Z"
+ },
+ "scenes:Wanderer above the sea of fog": {
+  "vote": 1,
+  "at": "2026-12-10T05:59:45.686Z"
+ },
+ "scenes:The booster comes home": {
+  "vote": 1,
+  "at": "2026-12-10T06:00:04.251Z"
+ },
+ "scenes:Impression, sunrise": {
+  "vote": -1,
+  "at": "2026-12-10T06:00:08.564Z"
+ },
+ "scenes:Totality": {
+  "vote": 1,
+  "at": "2026-12-10T06:00:27.643Z"
+ },
+ "encore:Circles draw Ohio": {
+  "vote": -1,
+  "at": "2026-12-10T06:00:36.163Z"
+ },
+ "encore:Circles draw pi": {
+  "vote": 1,
+  "at": "2026-12-10T06:00:52.793Z"
+ },
+ "encore:Circles draw a horse": {
+  "vote": 1,
+  "at": "2026-12-10T06:00:59.046Z"
+ },
+ "encore:Circles draw a rocket": {
+  "vote": -1,
+  "at": "2026-12-10T06:01:01.264Z"
+ },
+ "encore:Lead-in to run-out": {
+  "vote": -1,
+  "at": "2026-12-10T06:01:14.743Z"
+ },
+ "encore:Side A": {
+  "vote": -1,
+  "at": "2026-12-10T06:01:15.262Z"
+ },
+ "encore:Pins and comb": {
+  "vote": -1,
+  "at": "2026-12-10T06:01:16.120Z"
+ },
+ "encore:Player piano": {
+  "vote": -1,
+  "at": "2026-12-10T06:01:17.571Z"
+ },
+ "encore:Dam break, by speed": {
+  "vote": 1,
+  "at": "2026-12-10T06:01:26.325Z"
+ },
+ "ai:The horse, learned": {
+  "vote": 1,
+  "at": "2026-12-10T06:31:51.493Z"
+ },
+ "ai:Move 37": {
+  "vote": 1,
+  "at": "2026-12-10T06:32:02.251Z"
+ },
+ "ai:Regrowing a lizard": {
+  "vote": -1,
+  "at": "2026-12-10T06:32:09.042Z"
+ },
+ "scenes:Wheatfield with crows": {
+  "vote": -1,
+  "at": "2026-12-10T06:32:17.582Z"
+ }
+}
